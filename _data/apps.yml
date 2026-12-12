@@ -61,10 +61,10 @@ vaultstudio:
 jigsawquest:
   name: "Renchise Westward Games"
   category: "Casual & Games"
-  tagline: "5-in-1 Journey to the West Game Suite: Jigsaw, Memory, Solitaire, Peg Solitaire & FreeCell. 100% on-device privacy."
+  tagline: "5-in-1 Journey to the West Game Suite. 100% Free-to-Play, 100% Offline, No Account Required & Direct Play."
   logo: "/assets/images/jigsawquest/logo.png"
   feature_image: "/assets/images/jigsawquest/feature.webp"
-  disclaimer: "Renchise Westward Games is an independent, personally developed mobile game suite. It is an original creative work inspired by classical Journey to the West mythology, and is not affiliated with, endorsed by, or sponsored by any external game studio, publisher, or media corporation."
+  disclaimer: "Renchise Westward Games is an independent, personally developed mobile game suite. 100% free to play, 100% playable offline without internet, and requires zero account registration. It is not affiliated with, endorsed by, or sponsored by any external game studio or publisher."
   disclaimer_subtext: "Renchise Westward Games operates strictly on-device without cloud account synchronization. All custom photo uploads, puzzle progress, and achievement data remain local to your device."
   production_status: "Available on Google Play Store (Live since Nov 2026, v1.55)"
   production_link: "https://play.google.com/store/apps/details?id=com.renchise.puzzle"
