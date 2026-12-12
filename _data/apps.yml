@@ -66,7 +66,7 @@ jigsawquest:
   feature_image: "/assets/images/jigsawquest/feature.webp"
   disclaimer: "Renchise Westward Games is an independent, personally developed mobile game suite. 100% free to play, 100% playable offline without internet, and requires zero account registration. It is not affiliated with, endorsed by, or sponsored by any external game studio or publisher."
   disclaimer_subtext: "Renchise Westward Games operates strictly on-device without cloud account synchronization. All custom photo uploads, puzzle progress, and achievement data remain local to your device."
-  production_status: "Available on Google Play Store (Live since Nov 2026, v1.55)"
+  production_status: "Upcoming Official Release on Google Play Store (Mid-December 2026, v1.55)"
   production_link: "https://play.google.com/store/apps/details?id=com.renchise.puzzle"
   internal_test_link: "https://play.google.com/apps/internaltest/4701014088258247732"
   android_store_link: "https://play.google.com/store/apps/details?id=com.renchise.puzzle"
