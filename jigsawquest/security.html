@@ -1,7 +1,7 @@
 ---
 layout: app-page
 app_key: jigsawquest
-title: "Renchise Journey Jigsaw - Security"
+title: "Renchise Westward Games - Security"
 page_title: "Security"
 category: "Security and data handling notes"
 
@@ -15,21 +15,21 @@ badges:
     type: ""
   - text: "Google AdMob"
     type: "gold"
-notice: "This page contains the Security details for Renchise Journey Jigsaw."
+notice: "This page contains the Security details for Renchise Westward Games."
 ---
 
 <div class="panel">
   <h3>Security</h3>
-  <p class="muted">How Renchise Journey Jigsaw protects your photos and game data</p>
+  <p class="muted">How Renchise Westward Games protects your photos and game data</p>
   <hr class="sep">
 
   {% include app_disclaimer.html %}
 
-  <h4>1. 100% On‑device storage &amp; Room Database</h4>
-  <p>All game save files, level progress, unlocked achievements, companion codex entries, and custom photo puzzles are stored <strong>locally on your device</strong> in a secure SQLite database (Room, <code>jigsaw.db</code>) and app-private storage (<code>filesDir/saved_photos</code>). The app does not use remote cloud servers or developer databases for your personal content.</p>
+  <h4>1. 100% On‑device storage &amp; Room Database (v8)</h4>
+  <p>All game save files across all 5 mini-games, level progress, unlocked achievements, companion codex entries, relics, and custom photo puzzles are stored <strong>locally on your device</strong> in a secure SQLite database (Room v8, <code>jigsaw.db</code>) and app-private storage (<code>filesDir/saved_photos</code>). The app does not use remote cloud servers or developer databases for your personal content.</p>
 
   <h4>2. Android Application Sandbox</h4>
-  <p>Renchise Journey Jigsaw relies on Android's built-in application sandboxing architecture. Database records, preferences, and custom photo files stored within the app's private directory are strictly isolated from other installed applications on your device.</p>
+  <p>Renchise Westward Games relies on Android's built-in application sandboxing architecture. Database records, preferences, and custom photo files stored within the app's private directory are strictly isolated from other installed applications on your device.</p>
 
   <h4>3. Secure In-App Purchases via Google Play Billing</h4>
   <p>In-app purchases (such as coin bundles or vault slot upgrades) are handled exclusively through Google Play's secure billing service (<code>billing-ktx</code>). Financial data and payment credentials are processed entirely by Google Play; no payment information is ever exposed to or stored by Renchise.</p>
